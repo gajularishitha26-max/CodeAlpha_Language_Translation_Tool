@@ -1,0 +1,28 @@
+# Environment / secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model weights & generated media (too large / regenerable)
+*.keras
+*.h5
+*.pt
+*.mp4
+*.avi
+*.mov
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
